@@ -1,2 +1,9 @@
 # SYS-350-01
+
+## Notes:
+
 * [[ 8/28/2024 ]]
+
+## Milestones
+
+* [[ Milestone 1 ]]
