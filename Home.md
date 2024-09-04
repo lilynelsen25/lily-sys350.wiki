@@ -1,3 +1,2 @@
-Welcome to the lily-sys350 wiki!
-
+# SYS-350-01
 * [[ 8/28/2024 ]]
